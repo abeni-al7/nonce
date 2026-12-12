@@ -1,0 +1,541 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T18:06:56+00:00",
+  "title": "Design System: Nonce",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Queue Pavement",
+        "canonical": "#ebeae5",
+        "oklch": "oklch(93.6% 0.007 97)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252523",
+          "#43423f",
+          "#62615d",
+          "#83827e",
+          "#a6a5a1",
+          "#cac9c6",
+          "#efeeeb"
+        ]
+      },
+      "sheet": {
+        "role": "neutral",
+        "displayName": "White Bond",
+        "canonical": "#fdfdfb",
+        "oklch": "oklch(99.3% 0.003 106)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252524",
+          "#424241",
+          "#616160",
+          "#828281",
+          "#a5a5a3",
+          "#c9c9c8",
+          "#eeeeed"
+        ]
+      },
+      "sheet-2": {
+        "role": "neutral",
+        "displayName": "Bond, Shaded",
+        "canonical": "#f3f2ee",
+        "oklch": "oklch(96.1% 0.005 95)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252523",
+          "#434240",
+          "#62615e",
+          "#83827f",
+          "#a6a5a2",
+          "#cac9c6",
+          "#efeeec"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Sheet Rule",
+        "canonical": "#c9c7bf",
+        "oklch": "oklch(82.9% 0.011 95)",
+        "tonalRamp": [
+          "#0c0b09",
+          "#262521",
+          "#43423d",
+          "#63615b",
+          "#84827b",
+          "#a7a59e",
+          "#cbc9c3",
+          "#f0eeea"
+        ]
+      },
+      "rule-2": {
+        "role": "neutral",
+        "displayName": "Faint Rule",
+        "canonical": "#e0ded7",
+        "oklch": "oklch(90.0% 0.010 94)",
+        "tonalRamp": [
+          "#0c0b09",
+          "#262522",
+          "#43423e",
+          "#63615c",
+          "#84827c",
+          "#a7a59f",
+          "#cac9c4",
+          "#f0eeea"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#1d1b20",
+        "oklch": "oklch(22.7% 0.010 304)",
+        "tonalRamp": [
+          "#0c0b0d",
+          "#262427",
+          "#434145",
+          "#626065",
+          "#838187",
+          "#a6a4a9",
+          "#cac8cd",
+          "#efedf2"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink, Second",
+        "canonical": "#4a4650",
+        "oklch": "oklch(40.2% 0.017 304)",
+        "tonalRamp": [
+          "#0c0a0e",
+          "#262429",
+          "#434048",
+          "#635f68",
+          "#84808b",
+          "#a7a3ad",
+          "#cbc7d0",
+          "#f0edf4"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Ink, Third",
+        "canonical": "#66616b",
+        "oklch": "oklch(50.1% 0.017 308)",
+        "tonalRamp": [
+          "#0c0a0e",
+          "#262429",
+          "#444047",
+          "#635f68",
+          "#85808a",
+          "#a7a3ac",
+          "#cbc7cf",
+          "#f0edf4"
+        ]
+      },
+      "plum": {
+        "role": "primary",
+        "displayName": "Awning Plum",
+        "canonical": "#2b1838",
+        "oklch": "oklch(25.1% 0.063 310)",
+        "tonalRamp": [
+          "#0f0814",
+          "#2b2033",
+          "#4a3b55",
+          "#6b5979",
+          "#8e789f",
+          "#af9cbf",
+          "#d2c1e0",
+          "#f5e9ff"
+        ]
+      },
+      "plum-2": {
+        "role": "primary",
+        "displayName": "Awning Plum, Lit",
+        "canonical": "#44294f",
+        "oklch": "oklch(33.2% 0.073 316)",
+        "tonalRamp": [
+          "#110715",
+          "#2d1e34",
+          "#4d3956",
+          "#6f567a",
+          "#9375a0",
+          "#b49ac0",
+          "#d7bfe1",
+          "#f8e8ff"
+        ]
+      },
+      "awning": {
+        "role": "primary",
+        "displayName": "Awning Lettering",
+        "canonical": "#f1eaf4",
+        "oklch": "oklch(94.5% 0.015 316)",
+        "tonalRamp": [
+          "#0c0a0d",
+          "#272428",
+          "#444046",
+          "#645f66",
+          "#868089",
+          "#a8a3ab",
+          "#ccc7ce",
+          "#f1edf3"
+        ]
+      },
+      "awning-2": {
+        "role": "primary",
+        "displayName": "Awning Lettering, Dim",
+        "canonical": "#cdbcd6",
+        "oklch": "oklch(81.7% 0.040 314)",
+        "tonalRamp": [
+          "#0e0911",
+          "#29222e",
+          "#483d4d",
+          "#695b70",
+          "#8b7c93",
+          "#ad9fb5",
+          "#d0c4d7",
+          "#f4eafa"
+        ]
+      },
+      "band": {
+        "role": "secondary",
+        "displayName": "Tonight's Wristband",
+        "canonical": "#c2185b",
+        "oklch": "oklch(53.1% 0.202 6)",
+        "tonalRamp": [
+          "#1e0008",
+          "#4a011e",
+          "#7c0336",
+          "#ac2052",
+          "#dd3b71",
+          "#fb7095",
+          "#fdb0c0",
+          "#ffe8ec"
+        ]
+      },
+      "band-tint": {
+        "role": "secondary",
+        "displayName": "Wristband Tint",
+        "canonical": "#f9e1eb",
+        "oklch": "oklch(93.2% 0.029 351)",
+        "tonalRamp": [
+          "#10090c",
+          "#2c2226",
+          "#4b3d43",
+          "#6d5b63",
+          "#917c85",
+          "#b29fa7",
+          "#d5c4cb",
+          "#f8eaf0"
+        ]
+      },
+      "band-ink": {
+        "role": "secondary",
+        "displayName": "Wristband Ink",
+        "canonical": "#8c0f41",
+        "oklch": "oklch(41.9% 0.158 5)",
+        "tonalRamp": [
+          "#1e0008",
+          "#48061f",
+          "#711f3a",
+          "#9e3757",
+          "#cc5276",
+          "#eb7e9a",
+          "#feb0c1",
+          "#ffe8ec"
+        ]
+      },
+      "red": {
+        "role": "tertiary",
+        "displayName": "Door Red",
+        "canonical": "#c4302b",
+        "oklch": "oklch(54.2% 0.186 27)",
+        "tonalRamp": [
+          "#1f0000",
+          "#4d0003",
+          "#7b1412",
+          "#aa2d28",
+          "#db4840",
+          "#f9796c",
+          "#feb3a9",
+          "#ffe9e5"
+        ]
+      },
+      "red-ink": {
+        "role": "tertiary",
+        "displayName": "Door Red Ink",
+        "canonical": "#a3221e",
+        "oklch": "oklch(46.8% 0.166 28)",
+        "tonalRamp": [
+          "#1f0000",
+          "#4b0505",
+          "#761e19",
+          "#a4372f",
+          "#d35248",
+          "#f17f72",
+          "#feb4aa",
+          "#ffe9e5"
+        ]
+      },
+      "pencil": {
+        "role": "tertiary",
+        "displayName": "Pencil",
+        "canonical": "#5a6470",
+        "oklch": "oklch(49.9% 0.023 253)",
+        "tonalRamp": [
+          "#080b10",
+          "#20262c",
+          "#3c434b",
+          "#59626d",
+          "#798390",
+          "#9da6b1",
+          "#c2cad4",
+          "#e8eff8"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The verdict sentence only; door-red ink on a bypass."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "Header wordmark; also the empty-state heading."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Panel titles on their shaded strip."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Sub-titles, the opened row title, field labels."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, tabular numerals."
+      },
+      "body-sm": {
+        "displayName": "Body Sm",
+        "purpose": "Hints, syntax key, policy facts, fixes, footer."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Column heads, guest kinds, mark words."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Buttons and segments."
+      },
+      "stat": {
+        "displayName": "Stat",
+        "purpose": "The four verdict counts."
+      },
+      "code": {
+        "displayName": "Code",
+        "purpose": "Inline directives and sources in prose."
+      },
+      "data": {
+        "displayName": "Data",
+        "purpose": "Textareas, door-list cells, step names, strict header."
+      },
+      "chip": {
+        "displayName": "Chip",
+        "purpose": "Wristband chips."
+      }
+    },
+    "shadows": [
+      {
+        "name": "tab-selected-rule",
+        "value": "inset 0 3px 0 var(--ink)",
+        "purpose": "Top rule on the selected Share/Explain tab; a rule, not elevation. The system has no elevation shadows."
+      }
+    ],
+    "focus": {
+      "value": "outline: 2px solid var(--plum); outline-offset: 2px",
+      "purpose": "All focusable elements; awning-coloured on the plum band; inputs swap the ring for an ink border; menu items use a -2px offset."
+    },
+    "selection": {
+      "value": "background var(--band-tint), color var(--ink)",
+      "purpose": "Text selection as built (see drift: magenta outside credentials)."
+    },
+    "strike": {
+      "value": "2.5px var(--red) bar at 85% opacity, drawn per cell at top 19px, end to end",
+      "purpose": "Turned-away rows in the door list and gatecrashers; on phones a 2.5px red line-through on the load text."
+    },
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "All state transitions."
+      },
+      {
+        "name": "state",
+        "value": "160ms",
+        "purpose": "Button background and border changes."
+      },
+      {
+        "name": "highlight",
+        "value": "300ms",
+        "purpose": "A finding lit from a citation."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "transition: none",
+        "purpose": "prefers-reduced-motion removes every transition."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "one-column",
+        "value": "1180px"
+      },
+      {
+        "name": "phone",
+        "value": "760px"
+      }
+    ],
+    "layout": {
+      "barHeight": "56px",
+      "maxWidth": "1600px",
+      "columns": "4fr 8fr",
+      "gutter": "24px",
+      "verdictColumns": "5fr 6fr",
+      "doorColumns": "140px / fluid (min 240px) / 182px / 212px / 84px per policy",
+      "menuWidth": "min(380px, 90vw)",
+      "phoneGutter": "12px page, 16px panel"
+    }
+  },
+  "components": [
+    {
+      "name": "Bar Button",
+      "kind": "button",
+      "refersTo": "button-bar",
+      "description": "Header actions on the plum awning: Examples, Share, Explain.",
+      "html": "<div class=\"ds-bar\"><button class=\"ds-btn ds-btn-bar\">Share</button></div>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 16px;border:1px solid transparent;border-radius:0;background:none;font:700 0.9375rem/1 var(--sans,'Hanken Grotesk',system-ui,sans-serif);cursor:pointer;transition:background-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1)),border-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1));}.ds-btn:focus-visible{outline:2px solid var(--plum,#2b1838);outline-offset:2px;}.ds-btn:disabled{opacity:.55;cursor:not-allowed;}.ds-bar{background:var(--plum,#2b1838);padding:8px;}.ds-btn-bar{border-color:var(--awning-2,#cdbcd6);color:var(--awning,#f1eaf4);}.ds-btn-bar:hover:not(:disabled){background:var(--plum-2,#44294f);}.ds-btn-bar:focus-visible{outline-color:var(--awning,#f1eaf4);}"
+    },
+    {
+      "name": "Ink Button",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "Primary action inside a panel: Copy header, Make a link, Explain.",
+      "html": "<button class=\"ds-btn ds-btn-ink\">Copy header</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 16px;border:1px solid transparent;border-radius:0;background:none;font:700 0.9375rem/1 var(--sans,'Hanken Grotesk',system-ui,sans-serif);cursor:pointer;transition:background-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1)),border-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1));}.ds-btn:focus-visible{outline:2px solid var(--plum,#2b1838);outline-offset:2px;}.ds-btn:disabled{opacity:.55;cursor:not-allowed;}.ds-btn-ink{background:var(--ink,#1d1b20);color:var(--sheet,#fdfdfb);}.ds-btn-ink:hover:not(:disabled){background:var(--plum,#2b1838);}"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Secondary action: Show it at the door, Delete.",
+      "html": "<button class=\"ds-btn ds-btn-quiet\">Show it at the door</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 16px;border:1px solid transparent;border-radius:0;background:none;font:700 0.9375rem/1 var(--sans,'Hanken Grotesk',system-ui,sans-serif);cursor:pointer;transition:background-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1)),border-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1));}.ds-btn:focus-visible{outline:2px solid var(--plum,#2b1838);outline-offset:2px;}.ds-btn:disabled{opacity:.55;cursor:not-allowed;}.ds-btn-quiet{border-color:var(--rule,#c9c7bf);color:var(--ink,#1d1b20);}.ds-btn-quiet:hover:not(:disabled){background:var(--sheet-2,#f3f2ee);}"
+    },
+    {
+      "name": "Segmented Switch",
+      "kind": "custom",
+      "refersTo": "segment",
+      "description": "As written / Strict policy above the door list.",
+      "html": "<div class=\"ds-seg\"><button class=\"is-on\">As written</button><button>Strict policy</button></div>",
+      "css": ".ds-seg{display:inline-flex;border:1px solid var(--ink,#1d1b20);}.ds-seg button{min-height:36px;padding:0 12px;border:0;background:var(--sheet,#fdfdfb);color:var(--ink,#1d1b20);font:700 .9375rem var(--sans,'Hanken Grotesk',sans-serif);cursor:pointer;}.ds-seg button+button{border-left:1px solid var(--ink,#1d1b20);}.ds-seg button.is-on{background:var(--ink,#1d1b20);color:var(--sheet,#fdfdfb);}.ds-seg button:focus-visible{outline:2px solid var(--plum,#2b1838);outline-offset:2px;}"
+    },
+    {
+      "name": "Code Input",
+      "kind": "input",
+      "refersTo": "input-code",
+      "description": "Policy and page textareas, typed in mono.",
+      "html": "<textarea class=\"ds-code-input\" rows=\"4\">Content-Security-Policy: default-src 'self'; script-src 'self' 'nonce-r4nd0m'</textarea>",
+      "css": ".ds-code-input{width:100%;padding:12px;border:1px solid var(--rule,#c9c7bf);border-radius:0;background:var(--sheet,#fdfdfb);color:var(--ink,#1d1b20);font:400 .8125rem/1.6 var(--mono,'Spline Sans Mono',monospace);resize:vertical;}.ds-code-input:focus{border-color:var(--ink,#1d1b20);outline:none;}"
+    },
+    {
+      "name": "Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "White list sheet with a shaded title strip.",
+      "html": "<section class=\"ds-panel\"><h2 class=\"ds-panel-title\">Findings <span class=\"ds-count\">3</span></h2><p class=\"ds-panel-intro\">Every load on the page, decided the way the browser decides it.</p></section>",
+      "css": ".ds-panel{border:1px solid var(--rule,#c9c7bf);background:var(--sheet,#fdfdfb);font-family:var(--sans,'Hanken Grotesk',system-ui,sans-serif);}.ds-panel-title{margin:0;padding:12px 24px;border-bottom:1px solid var(--rule,#c9c7bf);background:var(--sheet-2,#f3f2ee);font-size:1.1875rem;font-weight:700;line-height:1.3;}.ds-count{margin-left:4px;color:var(--ink-3,#66616b);font-weight:400;}.ds-panel-intro{margin:0;padding:16px 24px 12px;color:var(--ink-2,#4a4650);max-width:75ch;}"
+    },
+    {
+      "name": "Door Marks",
+      "kind": "custom",
+      "description": "The four marks: In, Turned away, In written down, Got in. Each carries its word.",
+      "html": "<div class=\"ds-marks\"><span class=\"ds-mark ds-mark-in\"><svg width=\"26\" height=\"20\" viewBox=\"0 0 26 20\" aria-hidden=\"true\"><path d=\"M3 11.5c2.2 1.6 3.7 3.3 5 5.2C11.4 10.6 16.6 5.4 23 2.6\"/></svg><span>In</span></span><span class=\"ds-mark ds-mark-away\"><svg width=\"26\" height=\"20\" viewBox=\"0 0 26 20\" aria-hidden=\"true\"><path d=\"M2.5 13.2C9 9.8 16 7.6 23.5 6.4\"/></svg><span>Turned away</span></span><span class=\"ds-mark ds-mark-noted\"><svg width=\"26\" height=\"20\" viewBox=\"0 0 26 20\" aria-hidden=\"true\"><path d=\"M13 3.2c5.6-.3 10 2.6 10 6.6s-4.6 7-10.2 7S3 14 3 10.1C3 6.6 6.6 3.9 12 3.4\"/></svg><span>In, written down</span></span><span class=\"ds-mark ds-mark-crashed\"><svg width=\"26\" height=\"20\" viewBox=\"0 0 26 20\" aria-hidden=\"true\"><path d=\"M3 11.5c2.2 1.6 3.7 3.3 5 5.2C11.4 10.6 16.6 5.4 23 2.6\"/></svg><span>Got in</span></span></div>",
+      "css": ".ds-marks{display:flex;flex-wrap:wrap;gap:16px;}.ds-mark{display:inline-flex;align-items:center;gap:6px;font-family:var(--sans,'Hanken Grotesk',system-ui,sans-serif);font-size:.875rem;font-weight:700;line-height:1.25;}.ds-mark svg{flex:none;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:3;stroke:var(--ink,#1d1b20);}.ds-mark-away,.ds-mark-crashed{color:var(--red-ink,#a3221e);}.ds-mark-away svg,.ds-mark-crashed svg{stroke:var(--red,#c4302b);}.ds-mark-noted{color:var(--pencil,#5a6470);font-weight:400;font-style:italic;}.ds-mark-noted svg{stroke:var(--pencil,#5a6470);stroke-width:1.4;}"
+    },
+    {
+      "name": "Door List Row",
+      "kind": "custom",
+      "description": "Signature: one row per load with mark, load, fallback chain and what let it in; a turned-away row is struck end to end in door red.",
+      "html": "<table class=\"ds-door\"><tbody><tr><td><span class=\"ds-mark ds-mark-in\"><svg width=\"26\" height=\"20\" viewBox=\"0 0 26 20\" aria-hidden=\"true\"><path d=\"M3 11.5c2.2 1.6 3.7 3.3 5 5.2C11.4 10.6 16.6 5.4 23 2.6\"/></svg><span>In</span></span></td><td><span class=\"ds-kind\">script</span><span class=\"ds-what\">https://shop.example/app.js</span></td><td class=\"ds-m\">script-src-elem → script-src</td><td><span class=\"ds-band\">nonce</span></td></tr><tr class=\"ds-away\"><td><span class=\"ds-mark ds-mark-away\"><svg width=\"26\" height=\"20\" viewBox=\"0 0 26 20\" aria-hidden=\"true\"><path d=\"M2.5 13.2C9 9.8 16 7.6 23.5 6.4\"/></svg><span>Turned away</span></span></td><td><span class=\"ds-kind\">script</span><span class=\"ds-what\">https://evil.example/x.js</span></td><td class=\"ds-m\">script-src-elem → script-src</td><td class=\"ds-none\">no source</td></tr></tbody></table>",
+      "css": ".ds-door{width:100%;border-collapse:collapse;background:var(--sheet,#fdfdfb);font-family:var(--sans,'Hanken Grotesk',system-ui,sans-serif);}.ds-door td{position:relative;padding:8px 12px 8px 0;border-bottom:1px solid var(--rule-2,#e0ded7);vertical-align:top;}.ds-away td::after{content:'';position:absolute;top:19px;left:0;right:0;height:2.5px;background:var(--red,#c4302b);opacity:.85;pointer-events:none;}.ds-kind{display:block;color:var(--ink-2,#4a4650);font-size:.875rem;font-weight:700;}.ds-what,.ds-m{font:400 .8125rem var(--mono,'Spline Sans Mono',monospace);}.ds-none{color:var(--red-ink,#a3221e);font-weight:700;font-size:.8125rem;}.ds-band{display:inline-flex;align-items:center;min-height:22px;padding:0 10px;border:1.5px solid var(--band,#c2185b);border-radius:11px;background:var(--band,#c2185b);color:#fff;font:600 .75rem/1 var(--mono,'Spline Sans Mono',monospace);}.ds-mark{display:inline-flex;align-items:center;gap:6px;font-family:var(--sans,'Hanken Grotesk',system-ui,sans-serif);font-size:.875rem;font-weight:700;line-height:1.25;}.ds-mark svg{flex:none;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:3;stroke:var(--ink,#1d1b20);}.ds-mark-away,.ds-mark-crashed{color:var(--red-ink,#a3221e);}.ds-mark-away svg,.ds-mark-crashed svg{stroke:var(--red,#c4302b);}.ds-mark-noted{color:var(--pencil,#5a6470);font-weight:400;font-style:italic;}.ds-mark-noted svg{stroke:var(--pencil,#5a6470);stroke-width:1.4;}"
+    },
+    {
+      "name": "Wristband",
+      "kind": "chip",
+      "refersTo": "wristband",
+      "description": "Credential chip: nonce, hash, plus-one; outlined for a nonce the policy does not list.",
+      "html": "<span class=\"ds-band\">nonce</span> <span class=\"ds-band ds-band-wrong\">old nonce</span>",
+      "css": ".ds-band{display:inline-flex;align-items:center;min-height:22px;padding:0 10px;border:1.5px solid var(--band,#c2185b);border-radius:11px;background:var(--band,#c2185b);color:#fff;font:600 .75rem/1 var(--mono,'Spline Sans Mono',monospace);white-space:nowrap;}.ds-band-wrong{background:none;color:var(--band-ink,#8c0f41);}"
+    },
+    {
+      "name": "Severity Tag",
+      "kind": "chip",
+      "refersTo": "severity-bypass",
+      "description": "Finding severity: Bypass filled red, Breaks filled ink, Note dashed, others outlined.",
+      "html": "<span class=\"ds-sev ds-sev-bypass\">Bypass</span> <span class=\"ds-sev ds-sev-breaks\">Breaks the page</span> <span class=\"ds-sev\">Weak</span> <span class=\"ds-sev ds-sev-note\">Note</span>",
+      "css": ".ds-sev{padding:1px 6px;border:1px solid var(--ink-2,#4a4650);font-family:var(--sans,'Hanken Grotesk',system-ui,sans-serif);font-size:.8125rem;font-weight:700;white-space:nowrap;}.ds-sev-bypass{border-color:var(--red,#c4302b);background:var(--red,#c4302b);color:#fff;}.ds-sev-breaks{border-color:var(--ink,#1d1b20);background:var(--ink,#1d1b20);color:var(--sheet,#fdfdfb);}.ds-sev-note{border-style:dashed;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Door List on the Night",
+    "overview": "**Creative North Star: \"The Door List on the Night\"**\n\nNonce draws a Content-Security-Policy as a venue's door policy. Every load the page makes arrives at the door; the policy is the guest list; a directive is the line of the list that covers that kind of guest, and when the line is missing the door reads the next one up. The shell is the venue's awning in deep plum with pale lettering, the work area is the pale pavement grey of the queue, and every panel is a white bond list sheet with a 1px rule. The decision is written the way a door person writes it: a black marker tick for in, a door-red strike for turned away, a grey pencil ring for let in but written down.\n\nThe interface is dense and literal. It is an operating tool for engineers with a header open in another tab, so everything re-decides as they type, data is set in a typed monospace face, and the page carries no ornament beyond the marks themselves. Colour is a state vocabulary, not decoration: door red belongs to refusals and bypasses, the Tyvek magenta wristband belongs to credentials (nonces, hashes, 'strict-dynamic' plus-ones), pencil grey belongs to report-only. Everything else is ink on paper.\n\nThe world refuses the category default for security tooling: a dark dashboard with shield icons, a letter grade and a red/green checklist. Nonce has no grade and no green; \"allowed\" is ink, because being let in is the ordinary case.",
+    "keyCharacteristics": [
+      "Plum awning header band; pavement-grey ground; white sheets with 1px rules; square corners.",
+      "Three hand-drawn marks (tick, strike, pencil ring), each always paired with its word.",
+      "Two fonts with fixed roles: Hanken Grotesk for words, Spline Sans Mono for anything typed from a policy or a page.",
+      "Colour only carries state: red for refusals and bypasses, magenta for credentials, pencil for report-only.",
+      "No shadows, no gradients, no fluid mono sizes."
+    ],
+    "rules": [
+      {
+        "name": "The One Meaning Rule",
+        "body": "Door red means refused or bypassed, magenta means a credential, pencil means report-only. A colour that carries one of these meanings never appears as decoration, and no state is told by colour alone: every mark carries its word or a visually hidden one.",
+        "section": "colors"
+      },
+      {
+        "name": "The No Green Rule",
+        "body": "Admitted is drawn in ink. The system has no success colour; the ordinary outcome stays quiet so refusals and bypasses carry the page.",
+        "section": "colors"
+      },
+      {
+        "name": "The Typed List Rule",
+        "body": "Anything copied from a header or a page (directive, source, URL, nonce, count) is set in Spline Sans Mono; every word Nonce writes itself is Hanken Grotesk.",
+        "section": "typography"
+      },
+      {
+        "name": "The Whole Step Rule",
+        "body": "The mono face sits at fixed steps (0.75, 0.8125, 0.875, 1.5rem) and never scales fluidly. Only the display verdict uses clamp().",
+        "section": "typography"
+      },
+      {
+        "name": "The Paper Stack Rule",
+        "body": "Nothing floats. A surface is raised by a darker border (rule to ink) or a shaded strip, never by a shadow or a gradient. The Examples menu is a white sheet with a 1px ink border, no shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** write every load's decision as a mark plus its word; a new state gets a new mark, never a new colour.",
+      "**Do** keep door red for refusals and bypasses, magenta for credentials, pencil for report-only, and ink for everything admitted.",
+      "**Do** set directives, sources, URLs and counts in Spline Sans Mono at its fixed steps; set everything Nonce says in Hanken Grotesk.",
+      "**Do** separate surfaces with 1px rules and shaded strips, and promote urgency with an ink border.",
+      "**Do** break the fallback chain only between directives and let long hosts wrap anywhere rather than overflow.",
+      "**Do** order a single column inputs first, then decisions."
+    ],
+    "donts": [
+      "**Don't** add a success green, a letter grade, shield icons or a dark security-dashboard shell.",
+      "**Don't** add shadows, gradients or rounded corners to sheets, buttons or inputs; the only rounded forms are the wristband pill and the path's control dots.",
+      "**Don't** use door red for form errors or decoration; errors are ink in a bordered box.",
+      "**Don't** use the wristband magenta as an accent outside credential chips.",
+      "**Don't** scale the mono face fluidly or set mono at weights the build does not load (400 and 600 only)."
+    ]
+  }
+}

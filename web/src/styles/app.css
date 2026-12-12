@@ -18,7 +18,7 @@ body {
 }
 
 ::selection {
-  background: var(--band-tint);
+  background: var(--plum-tint);
   color: var(--ink);
 }
 
@@ -135,7 +135,7 @@ a {
 }
 
 .btn-quiet {
-  border-color: var(--rule);
+  border-color: var(--ink-3);
   color: var(--ink);
 }
 
@@ -273,12 +273,12 @@ a {
 .code-input {
   width: 100%;
   padding: var(--s-3);
-  border: 1px solid var(--rule);
+  border: 1px solid var(--ink-3);
   background: var(--sheet);
   color: var(--ink);
   font: 400 0.8125rem/1.6 var(--mono);
   resize: vertical;
-  caret-color: var(--band);
+  caret-color: var(--ink);
 }
 
 .code-input:focus {
@@ -299,7 +299,7 @@ a {
   width: 100%;
   min-height: 40px;
   padding: 0 var(--s-3);
-  border: 1px solid var(--rule);
+  border: 1px solid var(--ink-3);
   background: var(--sheet);
   color: var(--ink);
   font: inherit;
@@ -616,7 +616,7 @@ a {
 .door tr.row-away td::after {
   content: '';
   position: absolute;
-  top: 19px;
+  top: 16px;
   left: 0;
   right: 0;
   height: 2.5px;
@@ -696,19 +696,12 @@ a {
   stroke-width: 3;
 }
 
-.mark-crashed {
-  color: var(--red-ink);
-}
-
-.mark-crashed svg {
-  stroke: var(--red);
-  stroke-width: 3;
-}
-
+.mark-crashed,
 .mark-away {
   color: var(--red-ink);
 }
 
+.mark-crashed svg,
 .mark-away svg {
   stroke: var(--red);
   stroke-width: 3;
@@ -734,7 +727,7 @@ a {
   border: 1.5px solid var(--band);
   border-radius: 11px;
   background: var(--band);
-  color: #fff;
+  color: var(--sheet);
   font: 600 0.75rem/1 var(--mono);
   white-space: nowrap;
 }
@@ -909,7 +902,7 @@ a {
 .sev-bypass {
   border-color: var(--red);
   background: var(--red);
-  color: #fff;
+  color: var(--sheet);
 }
 
 .sev-breaks {
@@ -1054,7 +1047,7 @@ a {
 }
 
 .cite-bad {
-  color: var(--red-ink);
+  color: var(--ink-2);
   text-decoration: line-through;
 }
 
@@ -1218,7 +1211,6 @@ a {
     display: none;
   }
 
-  /* On a phone the row is a grid, so one stroke crosses the whole entry. */
   /* On a phone the entry stacks, so the marker strikes the load itself. */
   .door tr.row-away td::after {
     display: none;
