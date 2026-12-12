@@ -52,7 +52,7 @@ export function SharePanel({ makeDoc, sharedId }: ShareProps) {
   if (!shareAvailable && !link)
     return (
       <div className="tab-body">
-        <p>Links need the Nonce share server, and this hosted copy is not connected to one yet. The policy and the loads are in the two boxes on the left, ready to copy, and the share server runs locally with the steps in the project’s README.</p>
+        <p>Links need the Nonce share server, and this hosted copy is not connected to one yet. The policy and the loads are in the Policy and Page boxes, ready to copy, and the share server runs locally with the steps in the project’s README.</p>
       </div>
     )
 

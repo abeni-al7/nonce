@@ -37,7 +37,7 @@ export function StrictPanel({ report, onShow }: { report: Report; onShow: () => 
             <ul className="change-list">
               {s.mustChange.map((r, i) => (
                 <li key={i}>
-                  <span className="mono">{r.resource.raw}</span>
+                  <span className="mono">{r.resource.note ? `${r.resource.kind}: ${r.resource.note}` : r.resource.raw}</span>
                   <span>
                     <Coded text={changeFor(r.resource.kind, r.checks[0]?.reason ?? '')} />
                   </span>

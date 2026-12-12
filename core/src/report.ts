@@ -26,6 +26,8 @@ export function analyze(input: { policy: string; resources: string }): Report {
   const found = findings(policies.policies, results, resources.page)
   const strict = policies.policies.length ? strictPolicy(policies.policies, resources.resources, resources.page) : undefined
   const tried = policies.policies.length ? [...attempts(policies.policies, resources.page), ...riskyAttempts(policies.policies, resources.page)] : []
+  // The strict policy faces the same attempts, including the trusted-host ones, so the two tallies compare.
+  if (strict) strict.attempts = evaluate([strict.policy], tried.map((t) => t.resource), resources.page)
   return { policies, resources, results, attempts: tried, findings: found, strict, verdict: verdictOf(policies, found) }
 }
 

@@ -543,8 +543,24 @@ a {
   background: var(--sheet-2);
 }
 
-.door .col-mark {
-  width: 168px;
+.door .w-mark {
+  width: 124px;
+}
+
+.door .w-line {
+  width: 182px;
+}
+
+.door .w-by {
+  width: 172px;
+}
+
+.door .w-policy {
+  width: 84px;
+}
+
+.policy-strip {
+  display: none;
 }
 
 .door td.col-mark {
@@ -590,19 +606,25 @@ a {
   font-size: 0.875rem;
 }
 
-/* A turned-away load is struck through in the door's marker. */
-.row-away .guest-what {
-  text-decoration: line-through;
-  text-decoration-color: var(--red);
-  text-decoration-thickness: 2.5px;
+/* A turned-away row is struck through in the door's marker, end to end. */
+.door tr.row-away td {
+  position: relative;
 }
 
-.is-attacker .row-away .guest-what {
-  text-decoration: none;
+/* Drawn per cell: a pseudo-element on the row itself would become an extra table cell. */
+.door tr.row-away td::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 2.5px;
+  background: var(--red);
+  opacity: 0.85;
+  pointer-events: none;
 }
 
 .door .col-line {
-  width: 190px;
   color: var(--ink);
   font-size: 0.8125rem;
 }
@@ -616,7 +638,6 @@ a {
 }
 
 .door .col-by {
-  width: 210px;
   font-size: 0.8125rem;
 }
 
@@ -631,8 +652,17 @@ a {
 }
 
 .door .col-policy {
-  width: 48px;
   text-align: center;
+}
+
+.col-policy-kind {
+  display: block;
+  font-weight: 400;
+}
+
+.col-policy-kind.is-report {
+  color: var(--pencil);
+  font-style: italic;
 }
 
 .door td.col-policy .mark svg {
@@ -646,7 +676,7 @@ a {
   gap: 6px;
   font-size: 0.875rem;
   font-weight: 700;
-  white-space: nowrap;
+  line-height: 1.25;
 }
 
 .mark svg {
@@ -677,10 +707,6 @@ a {
 .mark-away svg {
   stroke: var(--red);
   stroke-width: 3;
-}
-
-.is-attacker .mark-away {
-  color: var(--ink-2);
 }
 
 .mark-noted {
@@ -1054,8 +1080,32 @@ a {
     grid-template-columns: minmax(0, 1fr);
   }
 
+  /* One column: the inputs first, then the decision, then the rest of the left column. */
+  .col-left,
   .col-right {
-    order: -1;
+    display: contents;
+  }
+
+  .p-policy {
+    order: 1;
+  }
+
+  .example-story {
+    order: 2;
+    margin-top: 0;
+  }
+
+  .p-page {
+    order: 3;
+  }
+
+  .col-right > * {
+    order: 4;
+  }
+
+  .p-summary,
+  .tabs {
+    order: 5;
   }
 }
 
@@ -1132,22 +1182,56 @@ a {
   }
 
   .door td.col-mark {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--s-2);
     grid-column: 1 / -1;
-    width: auto;
     padding: 0;
   }
 
-  .col-guest {
+  .policy-strip {
+    display: inline-flex;
+    gap: var(--s-3);
+    color: var(--ink-2);
+    font-size: 0.8125rem;
+  }
+
+  .policy-strip svg {
+    width: 20px;
+  }
+
+  .door td.col-guest,
+  .door td.col-line,
+  .door td.col-by {
     grid-column: 1 / -1;
     min-width: 0;
   }
 
-  .col-line {
-    white-space: normal;
-  }
-
   .door td.col-policy {
     display: none;
+  }
+
+  /* On a phone the row is a grid, so one stroke crosses the whole entry. */
+  .door tr.row-away {
+    position: relative;
+  }
+
+  .door tr.row-away td::after {
+    display: none;
+  }
+
+  .door tr.row-away::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 2.5px;
+    background: var(--red);
+    opacity: 0.85;
+    pointer-events: none;
   }
 
   .door-path {

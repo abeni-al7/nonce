@@ -38,6 +38,13 @@ export function DoorTable({ results, policies, attacker = false, open, onOpen, c
     <div className="door-scroll">
       <table className={`door${attacker ? ' is-attacker' : ''}`}>
         <caption className="visually-hidden">{caption}</caption>
+        <colgroup>
+          <col className="w-mark" />
+          <col />
+          <col className="w-line" />
+          <col className="w-by" />
+          {many && policies.map((p) => <col key={p.index} className="w-policy" />)}
+        </colgroup>
         <thead>
           <tr>
             <th scope="col" className="col-mark">
@@ -49,8 +56,8 @@ export function DoorTable({ results, policies, attacker = false, open, onOpen, c
             {many &&
               policies.map((p) => (
                 <th scope="col" key={p.index} className="col-policy" title={policyName(p)}>
-                  P{p.index + 1}
-                  {p.disposition === 'report' && <span className="visually-hidden"> (report-only)</span>}
+                  Policy {p.index + 1}
+                  <span className={`col-policy-kind${p.disposition === 'report' ? ' is-report' : ''}`}>{p.disposition === 'enforce' ? 'enforced' : 'report-only'}</span>
                 </th>
               ))}
           </tr>
@@ -68,6 +75,19 @@ export function DoorTable({ results, policies, attacker = false, open, onOpen, c
               <tr key={i} className={`row-${mark}${isOpen ? ' is-open' : ''}`}>
                 <td className="col-mark">
                   <DoorMark mark={mark} />
+                  {many && (
+                    <span className="policy-strip" aria-hidden="true">
+                      {policies.map((pol) => {
+                        const ck = r.checks.find((x) => x.policy === pol.index)
+                        const m = !ck ? null : ck.outcome === 'allowed' ? 'in' : pol.disposition === 'report' ? 'noted' : 'away'
+                        return (
+                          <span key={pol.index}>
+                            {pol.index + 1} {m && <DoorMark mark={m} showWord={false} />}
+                          </span>
+                        )
+                      })}
+                    </span>
+                  )}
                 </td>
                 <td className="col-guest">
                   <button type="button" className="guest" aria-expanded={isOpen} aria-controls="door-path" onClick={() => onOpen(isOpen ? null : i)}>
@@ -78,7 +98,7 @@ export function DoorTable({ results, policies, attacker = false, open, onOpen, c
                 </td>
                 <td className="col-line mono">{c?.directive ? <Chain text={chainText(p, r.effective)} /> : <span className="unset">{r.effective}, not set</span>}</td>
                 <td className="col-by">
-                  {r.status === 'blocked' && !attacker ? (
+                  {r.status !== 'allowed' && !(attacker && r.status === 'reported') && !r.checks.find((x) => x.outcome === 'allowed' && x.matched) ? (
                     <span className="by-none">no source</span>
                   ) : cred ? (
                     <Band kind={cred} />

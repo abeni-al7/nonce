@@ -13,6 +13,8 @@ async function page(width, height, path = '/', wait = '.verdict') {
   p.on('pageerror', (e) => errors.push(String(e)))
   p.on('console', (m) => m.type() === 'error' && errors.push(m.text()))
   await p.goto(url + path)
+  // Element shots scroll the page; keep the sticky header from painting over them.
+  await p.addStyleTag({ content: '.topbar { position: static !important; }' })
   await p.evaluate(() => document.fonts.ready)
   await p.locator(wait).waitFor({ timeout: 20000 })
   await p.waitForTimeout(400)

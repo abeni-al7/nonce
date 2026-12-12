@@ -4,7 +4,7 @@ import { policyName } from '../lib/view.ts'
 export function PolicyPanel({ text, report, onText }: { text: string; report: Report; onText: (v: string) => void }) {
   const problems = report.policies.problems
   return (
-    <section className="panel" aria-labelledby="policy-h">
+    <section className="panel p-policy" aria-labelledby="policy-h">
       <h2 id="policy-h" className="panel-title">
         Policy
       </h2>
@@ -44,7 +44,7 @@ export function PolicyPanel({ text, report, onText }: { text: string; report: Re
 export function PagePanel({ text, report, onText }: { text: string; report: Report; onText: (v: string) => void }) {
   const problems = report.resources.problems
   return (
-    <section className="panel" aria-labelledby="page-h">
+    <section className="panel p-page" aria-labelledby="page-h">
       <h2 id="page-h" className="panel-title">
         What the page loads
       </h2>
@@ -106,7 +106,7 @@ export function PagePanel({ text, report, onText }: { text: string; report: Repo
 
 export function PoliciesSummary({ report }: { report: Report }) {
   return (
-    <section className="panel" aria-labelledby="summary-h">
+    <section className="panel p-summary" aria-labelledby="summary-h">
       <h2 id="summary-h" className="panel-title">
         Policies the browser sees
       </h2>
@@ -116,7 +116,7 @@ export function PoliciesSummary({ report }: { report: Report }) {
             <span className="policy-name">{policyName(p)}</span>
             <span className={`enforce${p.disposition === 'report' ? ' is-report' : ''}`}>{p.disposition === 'enforce' ? 'enforced' : 'reports only'}</span>
             <span className="policy-facts">
-              {p.directives.size} directives{p.ignored.length > 0 ? `, ${p.ignored.length} ignored` : ''}
+              {p.directives.size} {p.directives.size === 1 ? 'directive' : 'directives'}{p.ignored.length > 0 ? `, ${p.ignored.length} ignored` : ''}
             </span>
           </li>
         ))}
