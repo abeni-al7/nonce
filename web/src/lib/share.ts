@@ -6,6 +6,9 @@ import { checkShared, type SharedCase } from '@nonce/core'
 const API = (import.meta.env.VITE_NONCE_API as string | undefined) ?? ''
 const KEYS = 'nonce.delete-keys'
 
+/** A hosted build made without VITE_NONCE_API has no share server to call. */
+export const shareAvailable = API !== '' || import.meta.env.DEV
+
 export interface Shared {
   id: string
   expiresAt: string
