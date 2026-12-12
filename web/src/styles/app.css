@@ -544,7 +544,7 @@ a {
 }
 
 .door .w-mark {
-  width: 124px;
+  width: 140px;
 }
 
 .door .w-line {
@@ -552,7 +552,7 @@ a {
 }
 
 .door .w-by {
-  width: 172px;
+  width: 212px;
 }
 
 .door .w-policy {
@@ -611,11 +611,12 @@ a {
   position: relative;
 }
 
-/* Drawn per cell: a pseudo-element on the row itself would become an extra table cell. */
+/* Drawn per cell, through the first line of every cell: a pseudo-element on the row itself
+   would become an extra table cell. */
 .door tr.row-away td::after {
   content: '';
   position: absolute;
-  top: 50%;
+  top: 19px;
   left: 0;
   right: 0;
   height: 2.5px;
@@ -677,6 +678,10 @@ a {
   font-size: 0.875rem;
   font-weight: 700;
   line-height: 1.25;
+}
+
+.mark-word {
+  white-space: nowrap;
 }
 
 .mark svg {
@@ -1214,24 +1219,24 @@ a {
   }
 
   /* On a phone the row is a grid, so one stroke crosses the whole entry. */
-  .door tr.row-away {
-    position: relative;
-  }
-
+  /* On a phone the entry stacks, so the marker strikes the load itself. */
   .door tr.row-away td::after {
     display: none;
   }
 
-  .door tr.row-away::after {
-    content: '';
-    position: absolute;
-    top: 50%;
-    left: 0;
-    right: 0;
-    height: 2.5px;
-    background: var(--red);
-    opacity: 0.85;
-    pointer-events: none;
+  .door tr.row-away .guest-what {
+    text-decoration: line-through;
+    text-decoration-color: var(--red);
+    text-decoration-thickness: 2.5px;
+  }
+
+  .door,
+  .door tbody {
+    display: block;
+  }
+
+  .door colgroup {
+    display: none;
   }
 
   .door-path {
