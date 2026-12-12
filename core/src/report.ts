@@ -1,7 +1,7 @@
 // One analysis: the policies, every resource's outcome, the findings, and the strict policy replayed.
 
 import { evaluate, type Result } from './evaluate.ts'
-import { findings, SEVERITY_ORDER, type Finding } from './findings.ts'
+import { attempts, findings, riskyAttempts, SEVERITY_ORDER, type Finding } from './findings.ts'
 import { parsePolicies, type ParsedPolicies } from './policy.ts'
 import { parseResources, type ParsedResources } from './resources.ts'
 import { strictPolicy, type Strict } from './strict.ts'
@@ -12,6 +12,8 @@ export interface Report {
   policies: ParsedPolicies
   resources: ParsedResources
   results: Result[]
+  /** What an attacker tries, decided by the enforced policies; allow-listed risky hosts that get in are added. */
+  attempts: Result[]
   findings: Finding[]
   strict?: Strict
   verdict: Verdict
@@ -23,7 +25,8 @@ export function analyze(input: { policy: string; resources: string }): Report {
   const results = evaluate(policies.policies, resources.resources, resources.page)
   const found = findings(policies.policies, results, resources.page)
   const strict = policies.policies.length ? strictPolicy(policies.policies, resources.resources, resources.page) : undefined
-  return { policies, resources, results, findings: found, strict, verdict: verdictOf(policies, found) }
+  const tried = policies.policies.length ? [...attempts(policies.policies, resources.page), ...riskyAttempts(policies.policies, resources.page)] : []
+  return { policies, resources, results, attempts: tried, findings: found, strict, verdict: verdictOf(policies, found) }
 }
 
 function verdictOf(p: ParsedPolicies, found: Finding[]): Verdict {

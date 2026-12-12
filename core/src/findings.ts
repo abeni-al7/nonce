@@ -40,18 +40,31 @@ export const RISKY_HOSTS: { host: string; path: string; why: string }[] = [
 
 const ATTACKER = 'https://attacker.example/x.js'
 
-/** Loads an attacker with an injection point would try, evaluated against the enforced policies. */
-function probes(enforced: Policy[], page: string): Result[] {
-  const list: Resource[] = [
-    { line: 0, kind: 'script', inline: true, raw: '<script>…</script> injected' },
-    { line: 0, kind: 'script', url: ATTACKER, raw: 'script from any host' },
-    { line: 0, kind: 'script', url: 'data:text/javascript,alert(1)', raw: 'data: script' },
-    { line: 0, kind: 'handler', raw: 'injected event handler' },
-    { line: 0, kind: 'javascript', raw: 'javascript: URL' },
-    { line: 0, kind: 'base', url: 'https://attacker.example/', raw: '<base href> injected' },
-    { line: 0, kind: 'object', url: 'https://attacker.example/x.swf', raw: '<object> from any host' },
-  ]
-  return evaluate(enforced, list, page)
+/** What an attacker who can add HTML to the page tries first, in the order findings use. */
+export const ATTEMPTS: Resource[] = [
+  { line: 0, kind: 'script', inline: true, raw: 'An injected <script> block' },
+  { line: 0, kind: 'script', url: ATTACKER, raw: 'A <script src> on the attacker’s server' },
+  { line: 0, kind: 'script', url: 'data:text/javascript,alert(1)', raw: 'A <script src> with a data: URL' },
+  { line: 0, kind: 'handler', raw: 'An injected onerror= handler' },
+  { line: 0, kind: 'javascript', raw: 'A javascript: link' },
+  { line: 0, kind: 'base', url: 'https://attacker.example/', raw: 'An injected <base href>' },
+  { line: 0, kind: 'object', url: 'https://attacker.example/x.swf', raw: 'An <object> from the attacker’s server' },
+]
+
+/** The attempts decided by the enforced policies; report-only policies stop nothing. */
+export function attempts(policies: Policy[], page: string): Result[] {
+  const enforced = policies.filter((p) => p.disposition === 'enforce')
+  return evaluate(enforced, ATTEMPTS, page)
+}
+
+/** Allow-listed hosts that serve attacker-usable script, as attempts of their own. */
+export function riskyAttempts(policies: Policy[], page: string): Result[] {
+  const enforced = policies.filter((p) => p.disposition === 'enforce')
+  if (!enforced.length) return []
+  // When any host gets in, naming each risky one adds nothing.
+  if (evaluate(enforced, [ATTEMPTS[1]!], page)[0]!.status === 'allowed') return []
+  const list: Resource[] = RISKY_HOSTS.map((r) => ({ line: 0, kind: 'script', url: `https://${r.host}${r.path}x.js`, raw: `A script the attacker published on ${r.host}` }))
+  return evaluate(enforced, list, page).filter((r) => r.status === 'allowed')
 }
 
 const list = (ns: number[]) => (ns.length === 1 ? `policy ${ns[0]}` : `policies ${ns.join(' and ')}`)
@@ -74,7 +87,7 @@ export function findings(policies: Policy[], results: Result[], page: string): F
   }
 
   if (enforced.length) {
-    const p = probes(enforced, page)
+    const p = evaluate(enforced, ATTEMPTS, page)
     const ok = (i: number) => p[i]!.status === 'allowed'
     const scriptDirectives = enforced.map((x) => directiveFor(x, 'script-src-elem'))
     if (scriptDirectives.some((d) => !d)) {

@@ -1,0 +1,41 @@
+:root {
+  /* The queue's pavement and the guest list's white bond. */
+  --ground: #ebeae5;
+  --sheet: #fdfdfb;
+  --sheet-2: #f3f2ee;
+  --rule: #c9c7bf;
+  --rule-2: #e0ded7;
+
+  --ink: #1d1b20;
+  --ink-2: #4a4650;
+  --ink-3: #66616b;
+
+  /* The venue's awning. */
+  --plum: #2b1838;
+  --plum-2: #44294f;
+  --awning: #f1eaf4;
+  --awning-2: #cdbcd6;
+
+  /* Tonight's wristband: credentials only. */
+  --band: #c2185b;
+  --band-tint: #f9e1eb;
+  --band-ink: #8c0f41;
+
+  /* The door's marker: refusals and bypasses only. */
+  --red: #c4302b;
+  --red-ink: #a3221e;
+  /* The pencil that writes down what report-only lets in. */
+  --pencil: #5a6470;
+
+  --sans: 'Hanken Grotesk', system-ui, sans-serif;
+  --mono: 'Spline Sans Mono', ui-monospace, monospace;
+
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}

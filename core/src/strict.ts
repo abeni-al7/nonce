@@ -2,6 +2,7 @@
 // directives kept. Replayed on the same resources, with every script tag in the HTML given the nonce.
 
 import { evaluate, type Result } from './evaluate.ts'
+import { ATTEMPTS } from './findings.ts'
 import { parsePolicy, type Policy } from './policy.ts'
 import type { Resource } from './resources.ts'
 
@@ -17,6 +18,8 @@ export interface Strict {
   mustChange: Result[]
   /** Other loads its kept directives still block, as they did before. */
   stillBlocked: Result[]
+  /** The attacker's attempts under the strict policy. */
+  attempts: Result[]
 }
 
 export function strictPolicy(policies: Policy[], resources: Resource[], page: string): Strict {
@@ -42,5 +45,5 @@ export function strictPolicy(policies: Policy[], resources: Resource[], page: st
   const results = evaluate([policy], adopted, page)
   const blocked = results.filter((r) => r.status === 'blocked')
   const scripty = (r: Result) => r.effective.startsWith('script-src') || r.effective === 'worker-src' || r.effective === 'object-src' || r.effective === 'base-uri'
-  return { text, policy, results, mustChange: blocked.filter(scripty), stillBlocked: blocked.filter((r) => !scripty(r)) }
+  return { text, policy, results, mustChange: blocked.filter(scripty), stillBlocked: blocked.filter((r) => !scripty(r)), attempts: evaluate([policy], ATTEMPTS, page) }
 }

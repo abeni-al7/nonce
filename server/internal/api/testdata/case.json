@@ -1,0 +1,6 @@
+{
+  "v": 1,
+  "title": "Shop",
+  "policy": "Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.shop.example",
+  "resources": "page https://shop.example/\nscript /assets/app.js\nscript https://cdn.jsdelivr.net/npm\nscript https://www.googletagmanager.com/gtag\nscript inline  # gtag config snippet\nhandler onclick  # the \"Add to cart\" buttons\nstyle https://fonts.googleapis.com/css2\nstyle inline\nfont https://fonts.gstatic.com/s\nimg https://images.shop.example/p\nimg data:image/png;base64,iVBOR\nconnect https://api.shop.example/cart\nconnect https://www.google-analytics.com/g  # gtag beacon\nframe https://www.youtube.com/embed  # product video"
+}
